@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>promise</title>
+</head>
+<body>
+    <script>
+console.log("before promise")
+console.log("before promise")
+
+let p=new Promise((resolve,reject)=>{
+    setTimeout(()=>{
+        console.log("promise resolved after 3 second ");
+        reject("hi promise")
+
+    },3000)
+})
+p.catch((err)=>{
+    console.log(err + "promise ie rejected")
+})
+console.log(p)
+
+let p2=new Promise((resolve,reject)=>{
+    setTimeout(()=>{
+        resolve("promise resolved after 3 second p2 ");
+    },3000)
+})
+p2.then((value)=>{
+    document.write(value)
+})
+
+
+
+
+
+    </script>
+</body>
+</html>

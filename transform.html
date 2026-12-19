@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform</title>
+    <style>
+        .div{
+            width: 500px;
+            height: 500px;
+            background-color: aqua;
+            /* transform: translate(100px,50px); */
+            transform: scale(0.5);
+            transition: transform 1.5s linear;
+ /* transform: skew(20deg,20deg); */
+/*            
+     .div:hover{
+            transform: rotate(50deg);
+            transition: transform 1.5s ease-in-out; */
+            animation: title 2s linear;
+        } 
+@keyframes title{
+50%{
+    transform: skew(30deg,30deg);
+}100%{
+    transform: skew(30deg,30deg);
+}
+
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="div"></div>
+</body>
+</html>

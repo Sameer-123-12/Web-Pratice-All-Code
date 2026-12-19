@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>psedo class</title>
+    <style>
+li:not(.abc){
+    color:yellow;
+    background-color: blue;
+}
+:is(.para1, .para2) p{
+    background-color: red;
+    color: aqua;
+}p:hover{
+    background-color: green;
+    color: black;
+    transition: all 1s ease-in-out;
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="para1">
+        <p>Frist para</p>
+    </div>
+    <div class="para2">
+        <p>Second para</p>
+    </div>
+    <ul>
+<li class="abc"></li>
+<li class="nav-link">link no 2</li>
+<li class="nav-link">link no 3</li>
+<li class="nav-link">link no 4</li>
+<li class="nav-link">link no 5</li>
+<li class="abc">link no 6</li>
+<li class="nav-link">link no 7</li>
+
+
+
+    </ul>
+    <ul>
+        <li class="nav-link">link no 1</li>
+        <li class="nav-link"></li>
+        <li class="nav-link">link no 3</li>
+        <li class="nav-link">link no 4</li>
+        <li class="nav-link">link no 5</li>
+        <li class="nav-link">link no 6</li>
+        <li class="nav-link">link no 7</li>
+        
+        
+        
+            </ul>
+            <li class="nav-link">link no 7</li>
+            <div class="para">
+<p>para no 1</p>
+<p>para no 2</p>
+<p>para no 3</p>
+            </div>
+            <div>
+                <li class="nav-link">link no 7</li>
+            </div>
+</body>
+</html>

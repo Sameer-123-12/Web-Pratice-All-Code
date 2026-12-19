@@ -1,0 +1,63 @@
+.navbar-top {
+    background-color: #ff6a00;
+    color: white;
+    font-size: 14px;
+    padding: 5px 0;
+  }
+.hero {
+    background-color: #f5f8ff;
+    padding: 50px 20px;
+  }
+  .hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+  .hero p {
+    font-size: 1.2rem;
+  }
+  .register-btn {
+    margin-top: 20px;
+  }
+  .characters img {
+    max-width: 100%;
+    height: auto;
+    background-color: #f5f8ff;
+    border-style: none;
+    background-color: none;
+  }.card-img-top {
+    background: linear-gradient(to bottom, #009fe3, #007cc0);
+    padding: 30px;
+  }
+
+  .card-img-top img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .orange-text {
+    color: #ff7900;
+  }
+
+  .btn-orange {
+    background-color: #ff7900;
+    color: white;
+    border: none;
+  }
+
+  .btn-orange:hover {
+    background-color: #e66900;
+  }
+
+  .card {
+    border-radius: 10px;
+  }
+
+  .card-body {
+    text-align: center;
+  }
+
+  .title-section {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 30px;
+  }
